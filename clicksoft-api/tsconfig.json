@@ -1,0 +1,16 @@
+{
+  "extends": "@adonisjs/tsconfig/tsconfig.app.json",
+  "compilerOptions": {
+    "rootDir": "./",
+    "outDir": "./build",
+    "paths": {
+      "#controllers/*": ["./app/controllers/*"],
+      "#models/*": ["./app/models/*"],
+      "#repositories/*": ["./app/repositories/*"],
+      "#use_cases/*": ["./app/use_cases/*"],
+      "#exceptions/*": ["./app/exceptions/*"],
+      "#middleware/*": ["./app/middleware/*"]
+    },
+    "types": ["@adonisjs/lucid", "@adonisjs/core"]
+  }
+}

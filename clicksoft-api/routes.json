@@ -1,0 +1,73 @@
+{
+  "auth": {
+    "register": {
+      "method": "POST",
+      "url": "/auth/register",
+      "description": "Cria um novo usuário na plataforma",
+      "body": {
+        "fullName": "Ariane de Abreu Costa",
+        "email": "ariane@example.com",
+        "password": "123456"
+      }
+    },
+    "login": {
+      "method": "POST",
+      "url": "/auth/login",
+      "description": "Realiza login e retorna token de acesso",
+      "body": {
+        "email": "ariane@example.com",
+        "password": "123456"
+      }
+    }
+  },
+
+  "users": {
+    "listAll": {
+      "method": "GET",
+      "url": "/users",
+      "auth": "Bearer Token",
+      "description": "Lista todos os usuários"
+    },
+    "getProfile": {
+      "method": "GET",
+      "url": "/users/me",
+      "auth": "Bearer Token",
+      "description": "Retorna dados do usuário logado"
+    }
+  },
+
+  "tasks": {
+    "list": {
+      "method": "GET",
+      "url": "/tasks",
+      "auth": "Bearer Token",
+      "description": "Lista todas as tarefas do usuário logado"
+    },
+    "create": {
+      "method": "POST",
+      "url": "/tasks",
+      "auth": "Bearer Token",
+      "description": "Cria uma nova tarefa",
+      "body": {
+        "title": "Estudar AdonisJS",
+        "description": "Criar API com rotas, controllers e use-cases"
+      }
+    },
+    "update": {
+      "method": "PUT",
+      "url": "/tasks/:id",
+      "auth": "Bearer Token",
+      "description": "Atualiza uma tarefa existente",
+      "body": {
+        "title": "Atualizado",
+        "description": "Nova descrição"
+      }
+    },
+    "delete": {
+      "method": "DELETE",
+      "url": "/tasks/:id",
+      "auth": "Bearer Token",
+      "description": "Remove uma tarefa"
+    }
+  }
+}
